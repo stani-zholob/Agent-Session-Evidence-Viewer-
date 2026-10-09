@@ -1,0 +1,5 @@
+Built for Linux x86_64, Python 3.14.
+Requires libpython3.14.so.1.0, matching Python standard library, python3-gi, GTK 3, WebKitGTK 4.1.
+Application code is embedded as bytecode; no application .py file is needed.
+Bytecode can be reverse engineered. This is not Nuitka native compilation.
+Launch SessionEvidenceViewer from your graphical desktop session.
